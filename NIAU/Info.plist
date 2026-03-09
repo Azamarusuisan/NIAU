@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleIdentifier</key>
+    <string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+    <key>CFBundleName</key>
+    <string>NIAU</string>
+    <key>CFBundleDisplayName</key>
+    <string>NIAU</string>
+    <key>CFBundleVersion</key>
+    <string>$(CURRENT_PROJECT_VERSION)</string>
+    <key>CFBundleShortVersionString</key>
+    <string>$(MARKETING_VERSION)</string>
+    <key>CFBundleExecutable</key>
+    <string>$(EXECUTABLE_NAME)</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>GEMINI_API_KEY</key>
+    <string>$(GEMINI_API_KEY)</string>
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>診断に使用する写真を選択するために、フォトライブラリへのアクセスが必要です。</string>
+    <key>NSCameraUsageDescription</key>
+    <string>診断に使用する写真を撮影するために、カメラへのアクセスが必要です。</string>
+    <key>UILaunchScreen</key>
+    <dict/>
+</dict>
+</plist>
